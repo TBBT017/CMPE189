@@ -1,5 +1,6 @@
 from mininet.topo import Topo
 
+
 class CustomTopo(Topo):
     def build(self):
         h1 = self.addHost('h1')
@@ -12,9 +13,9 @@ class CustomTopo(Topo):
         self.addLink(h1, s1, bw=10)
         self.addLink(h2, s3, bw=10)
 
-        # two paths: s1-s2-s3 (longer) and s1-s3 (shorter/direct)
-        self.addLink(s1, s2, bw=10)
-        self.addLink(s2, s3, bw=10)
-        self.addLink(s1, s3, bw=10)
+        self.addLink(s1, s2, bw=10, delay='2ms')
+        self.addLink(s2, s3, bw=10, delay='2ms')
+        self.addLink(s1, s3, bw=10, delay='1ms')
+
 
 topos = {'mytopo': CustomTopo}
