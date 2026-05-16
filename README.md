@@ -2,6 +2,10 @@
 
 Implements dynamic path selection in SDN using Ryu and Mininet. The controller monitors topology and routes flows along the shortest path, adapting to the network graph automatically.
 
+# Team: 
+       @TBBT017 — Bui Bao Tran Tran
+       @ambtkm - Derek Yeh
+
 ## Topology
 
 ```
